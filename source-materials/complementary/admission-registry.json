@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "kind": "itqan-complementary-admission",
+  "realIntakeEnabled": false,
+  "sources": [],
+  "reviewers": [],
+  "reviews": []
+}

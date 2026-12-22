@@ -49,6 +49,11 @@ jobs:
           node --check scripts/smoke-production-browser.mjs
           node --check scripts/audit-v1-learner-journey.mjs
 
+      - name: Test complementary source admission (disabled real intake)
+        run: |
+          node scripts/validate-complementary-admission.mjs
+          node --test scripts/test-complementary-admission.mjs
+
       - name: Validate controlled Arabic content
         run: node scripts/validate-controlled-content.mjs
 
